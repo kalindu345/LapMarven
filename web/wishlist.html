@@ -1,0 +1,284 @@
+<!doctype html>
+<html class="no-js" lang="zxx">
+
+    <!-- wishlist31:27-->
+
+    <head>
+        <meta charset="utf-8">
+        <meta http-equiv="x-ua-compatible" content="ie=edge">
+        <title>LapMarven</title>
+        <meta name="description" content="">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <!-- Favicon -->
+        <link rel="shortcut icon" type="image/x-icon" href="assets/images/favicon.png">
+        <!-- Material Design Iconic Font-V2.2.0 -->
+        <link rel="stylesheet" href="assets/css/material-design-iconic-font.min.css">
+        <!-- Font Awesome -->
+        <link rel="stylesheet" href="assets/css/font-awesome.min.css">
+        <!-- Font Awesome Stars-->
+        <link rel="stylesheet" href="assets/css/fontawesome-stars.css">
+        <!-- Meanmenu CSS -->
+        <link rel="stylesheet" href="assets/css/meanmenu.css">
+        <!-- owl carousel CSS -->
+        <link rel="stylesheet" href="assets/css/owl.carousel.min.css">
+        <!-- Slick Carousel CSS -->
+        <link rel="stylesheet" href="assets/css/slick.css">
+        <!-- Animate CSS -->
+        <link rel="stylesheet" href="assets/css/animate.css">
+        <!-- Jquery-ui CSS -->
+        <link rel="stylesheet" href="assets/css/jquery-ui.min.css">
+        <!-- Venobox CSS -->
+        <link rel="stylesheet" href="assets/css/venobox.css">
+        <!-- Nice Select CSS -->
+        <link rel="stylesheet" href="assets/css/nice-select.css">
+        <!-- Magnific Popup CSS -->
+        <link rel="stylesheet" href="assets/css/magnific-popup.css">
+        <!-- Bootstrap V4.1.3 Fremwork CSS -->
+        <link rel="stylesheet" href="assets/css/bootstrap.min.css">
+        <!-- Helper CSS -->
+        <link rel="stylesheet" href="assets/css/helper.css">
+        <!-- Main Style CSS -->
+        <link rel="stylesheet" href="assets/css/style.css">
+        <!-- Responsive CSS -->
+        <link rel="stylesheet" href="assets/css/responsive.css">
+        <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css">
+        <!-- Modernizr js -->
+        <script src="assets/s/vendor/modernizr-2.8.3.min.js"></script>
+        <script src="https://unpkg.com/sweetalert/dist/sweetalert.min.js"></script>
+    </head>
+
+    <body onload="loadWishlistItems();">
+        <!--[if lt IE 8]>
+                    <p class="browserupgrade">You are using an <strong>outdated</strong> browser. Please <a href="http://browsehappy.com/">upgrade your browser</a> to improve your experience.</p>
+            <![endif]-->
+        <!-- Begin Body Wrapper -->
+        <div class="body-wrapper">
+            <!-- Begin Header Area -->
+            <header style="background-color:#000000;">
+
+                <!-- Header Top Area End Here -->
+                <!-- Begin Header Middle Area -->
+                <div class="header-middle pl-sm-0 pr-sm-0 pl-xs-0 pr-xs-0">
+                    <div class="container">
+                        <div class="row">
+                            <!-- Begin Header Logo Area -->
+                            <div class="col-lg-3">
+                                <div class="logo pb-sm-30 pb-xs-30">
+                                    <a href="index.html">
+                                        <img src="assets/images/menu/logo/main-logo.png" alt="">
+                                    </a>
+                                </div>
+                            </div>
+                            <!-- Header Logo Area End Here -->
+                            <!-- Begin Header Middle Right Area -->
+                            <div class="col-lg-9 pl-0 ml-sm-15 ml-xs-15">
+                                <!-- Begin Header Middle Searchbox Area -->
+
+                                <!-- Header Middle Searchbox Area End Here -->
+                                <!-- Begin Header Middle Right Area -->
+                                <div class="header-middle-right">
+                                    <ul class="hm-menu" style="display: flex; gap: 10px; align-items: center;">
+                                        <!-- User -->
+                                        <li style="list-style: none;">
+                                            <a href="login-register.html" style="background-color: yellow; color: black; padding: 10px 20px; border-radius: 6px; display: inline-block; font-size: 16px;text-decoration: none;">
+                                                <i class="fa fa-user" style="margin-right: 5px;"></i>| User
+                                            </a>
+                                        </li>
+
+                                        <!-- Cart -->
+                                        <li style="list-style: none;">
+                                            <a href="shopping-cart.html" style="background-color: yellow; color: black; padding: 10px 20px; border-radius: 6px; display: inline-block; font-size: 16px; ; text-decoration: none;">
+                                                <i class="fa fa-shopping-cart" style="margin-right: 5px;"></i>| Cart
+                                            </a>
+                                        </li>
+
+                                        <!-- Wishlist -->
+                                        <li style="list-style: none;">
+                                            <a href="wishlist.html" style="background-color: yellow; color: black; padding: 10px 20px; border-radius: 6px; display: inline-block; font-size: 16px; ; text-decoration: none;">
+                                                <i class="fa fa-heart" style="margin-right: 5px;"></i>| Wishlist
+                                            </a>
+                                        </li>
+                                    </ul>
+                                </div>
+                                <!-- Header Middle Right Area End Here -->
+                            </div>
+                            <!-- Header Middle Right Area End Here -->
+                        </div>
+                    </div>
+                </div>
+                <!-- Header Middle Area End Here -->
+                <!-- Begin Header Bottom Area -->
+                <div class="header-bottom header-sticky d-none d-lg-block d-xl-block">
+                    <div class="container">
+                        <div class="row">
+                            <div class="col-lg-12">
+                                <!-- Begin Header Bottom Menu Area -->
+                                <div class="hb-menu">
+                                    <nav>
+                                        <ul>
+                                            <li><a href="index.html">Home</a></li>
+                                            <li><a href="my-account.html">My Account</a></li>
+                                            <li><a href="wishlist.html">Wishlist</a></li>
+                                            <li><a href="shopping-cart.html">Shopping Cart</a></li>
+                                            <li><a href="search.html">Products</a></li>
+                                            <li><a href="order-history-user.html">Order History</a></li>
+                                        </ul>
+                                    </nav>
+                                </div>
+                                <!-- Header Bottom Menu Area End Here -->
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <!-- Header Bottom Area End Here -->
+
+            </header>
+            <!-- Header Area End Here -->
+
+            <!--Wishlist Area Strat-->
+            <div class="wishlist-area pt-60 pb-60">
+                <div class="container">
+                    <div class="row">
+                        <div class="col-12">
+
+                            <div class="table-content table-responsive">
+                                <table class="table">
+                                    <thead>
+                                        <tr>
+                                            <th class="li-product-remove">remove</th>
+                                            <th class="li-product-thumbnail">images</th>
+                                            <th class="cart-product-name">Product</th>
+                                            <th class="li-product-price">Unit Price</th>
+
+                                            <th class="li-product-add-cart">add to cart</th>
+                                        </tr>
+                                    </thead>
+                                    <tbody id="wishlist-container">
+
+                                    </tbody>
+                                </table>
+                            </div>
+
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <!--Wishlist Area End-->
+            <!-- Begin Footer Area -->
+            <footer class="footer-body" style="margin-top:100px;">
+                <div class="main-content">
+                    <div class="left box">
+                        <h2>About us</h2>
+                        <div class="content">
+                            <p>LapMarven is a dedicated e-commerce platform built exclusively for laptop enthusiasts and buyers. Our mission is simple — to provide a seamless and trusted shopping experience focused solely on laptops. Whether you're a student, a professional, a gamer, or a casual user, LapMarven offers a carefully curated range of the latest and most reliable laptop models from leading brands.</p>
+                            <div class="social">
+                                <span style="font-size:22px;margin-left:10px;"><i class="bi bi-facebook"></i></span>
+                                <span style="font-size:22px;margin-left:10px;"><i class="bi bi-twitter"></i></span>
+                                <span style="font-size:22px;margin-left:10px;"><i class="bi bi-instagram"></i></span>
+                                <span style="font-size:22px;margin-left:10px;"><i class="bi bi-youtube"></i></span>
+                                <span style="font-size:22px;margin-left:10px;"><i class="bi bi-google"></i></span>
+
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="center box">
+                        <h2>Address</h2>
+                        <div class="content">
+                            <div class="place">
+                                <span><i class="bi bi-house-fill"></i><span>
+                                        <span class="text">Kollupitiya,Colombo 03,SriLanka</span>
+                                        </div>
+
+                                        <div class="phone">
+                                            <span><i class="bi bi-telephone-fill"></i></span>
+                                            <span class="text">+94117 367 789</span>
+                                        </div>
+                                        <div class="email">
+                                            <span><i class="bi bi-envelope-fill"></i></span>
+                                            <span class="text">lapmaven@gmail.com</span>
+                                        </div>
+
+
+                                        </div>
+                                        </div>
+
+                                        <div class="right box">
+                                            <h2>Join Our Community</h2>
+                                            <div class="content">
+                                                <div class="phone">
+                                                    <span style="font-size:22px;margin-left:10px;"><i class="bi bi-facebook"></i></span>  <span style="margin-left:10px;">LapMarven</span>
+                                                </div>
+                                                <div class="phone">
+                                                    <span style="font-size:22px;margin-left:10px;"><i class="bi bi-instagram"></i></span>  <span style="margin-left:10px;">  @LapMarven</span>
+                                                </div>
+                                                <div class="phone">
+                                                    <span style="font-size:22px;margin-left:10px;"><i class="bi bi-youtube"></i></span>  <span style="margin-left:10px;">  LapMarven|Srilanka</span>
+                                                </div>
+
+                                                <div class="phone">
+                                                    <span style="font-size:22px;margin-left:10px;"><i class="bi bi-google"></i></span>  <span style="margin-left:10px;">  LapMarven.lk</span>
+                                                </div>
+
+                                            </div>
+                                        </div>
+                                        </div>
+                                        <div class="bottom" style="text-align:center;">
+
+                                            <span class="credit">Created By <span class="text-warning">LapMarven<span> | </span>
+                                                    <span> 2025 &copy; All rights reserved.</span>
+
+                                                    </div>
+                                                    </footer>
+                                                    <!-- Footer Area End Here -->
+
+                                                    </div>
+                                                    <!-- Body Wrapper End Here -->
+                                                    <!-- jQuery-V1.12.4 -->
+                                                    <script src="assets/js/vendor/jquery-1.12.4.min.js"></script>
+                                                    <!-- Popper js -->
+                                                    <script src="assets/js/vendor/popper.min.js"></script>
+                                                    <!-- Bootstrap V4.1.3 Fremwork js -->
+                                                    <script src="assets/js/vendor/bootstrap.min.js"></script>
+                                                    <!-- Ajax Mail js -->
+                                                    <script src="assets/js/vendor/ajax-mail.js"></script>
+                                                    <!-- Meanmenu js -->
+                                                    <script src="assets/js/vendor/jquery.meanmenu.min.js"></script>
+                                                    <!-- Wow.min js -->
+                                                    <script src="assets/js/vendor/wow.min.js"></script>
+                                                    <!-- Slick Carousel js -->
+                                                    <script src="assets/js/vendor/slick.min.js"></script>
+                                                    <!-- Owl Carousel-2 js -->
+                                                    <script src="assets/js/vendor/owl.carousel.min.js"></script>
+                                                    <!-- Magnific popup js -->
+                                                    <script src="assets/js/vendor/jquery.magnific-popup.min.js"></script>
+                                                    <!-- Isotope js -->
+                                                    <script src="assets/js/vendor/isotope.pkgd.min.js"></script>
+                                                    <!-- Imagesloaded js -->
+                                                    <script src="assets/js/vendor/imagesloaded.pkgd.min.js"></script>
+                                                    <!-- Mixitup js -->
+                                                    <script src="assets/js/vendor/jquery.mixitup.min.js"></script>
+                                                    <!-- Countdown -->
+                                                    <script src="assets/js/vendor/jquery.countdown.min.js"></script>
+                                                    <!-- Counterup -->
+                                                    <script src="assets/js/vendor/jquery.counterup.min.js"></script>
+                                                    <!-- Waypoints -->
+                                                    <script src="assets/js/vendor/waypoints.min.js"></script>
+                                                    <!-- Barrating -->
+                                                    <script src="assets/js/vendor/jquery.barrating.min.js"></script>
+                                                    <!-- Jquery-ui -->
+                                                    <script src="assets/js/vendor/jquery-ui.min.js"></script>
+                                                    <!-- Venobox -->
+                                                    <script src="assets/js/vendor/venobox.min.js"></script>
+                                                    <!-- Nice Select js -->
+                                                    <script src="assets/js/vendor/jquery.nice-select.min.js"></script>
+                                                    <!-- ScrollUp js -->
+                                                    <script src="assets/js/vendor/scrollUp.min.js"></script>
+                                                    <!-- Main/Activator js -->
+                                                    <script src="assets/js/vendor/main.js"></script>
+                                                    <script src="assets/js/wishlist.js"></script>
+                                                    </body>
+
+                                                    <!-- wishlist31:30-->
+
+                                                    </html>

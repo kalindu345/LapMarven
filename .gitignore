@@ -1,0 +1,16 @@
+# Generated files
+/build/
+/dist/
+/target/
+*.class
+
+# NetBeans private configuration
+/nbproject/private/
+
+# Log files
+*.log
+
+# Sensitive configuration
+.env
+.env.local
+
